@@ -1,0 +1,12 @@
+All files in my home directory
+.ansi_codes.sh, assets, .bash_aliases, .bash_history, .bash_logout, .bashrc,
+.cache, cis106, commands.txt, .config, .copilot, Desktop, Documents, .dotnet,
+Downloads, .fonts, .git, .gitconfig, .gnupg, .irb_history, keyrings.tar,
+.lesshst, .local, Music, Pictures, pizza, .pki, practice_exam, .profile,
+project_jupiter, Public, scripts, .shh, snap, .ssh, .sudo_as_admin_successful,
+.swp, Temp, Templates, .textFiles.sh, Videos, .viminfo, .vscode, .vscode-shared,
+wallpapers, website_ch1_lab7, .wget-hsts, wildcardpractice
+Total number of files in my home directory
+16
+Total number of directories in my home directory
+32
